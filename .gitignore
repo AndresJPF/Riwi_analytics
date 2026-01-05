@@ -144,6 +144,16 @@ ENV/
 env.bak/
 venv.bak/
 
+
+# Ignorar todos los archivos CSV
+*.csv
+
+# Ignorar carpetas específicas con archivos CSV
+database_tables/
+csv_tables/
+tables_csv/
+seeders/csv_reference/
+
 # Spyder project settings
 .spyderproject
 .spyproject
